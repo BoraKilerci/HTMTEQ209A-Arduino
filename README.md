@@ -64,7 +64,7 @@ Not known yet: brightness control, the meaning of the bytes the module returns o
 
 ## Status
 
-The protocol was verified on a real module with an Arduino Mega 2560. The library and its examples compile without warnings for the Mega 2560; the library itself has not been run on the module yet.
+Tested on a real module with an Arduino Mega 2560: all three examples work. Other boards have not been tried yet.
 
 ## License
 
